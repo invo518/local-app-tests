@@ -6,6 +6,7 @@ const port = 3000;
 
 app.use(express.json());
 
+
 // Use controllers
 app.use('/users', userController);
 
